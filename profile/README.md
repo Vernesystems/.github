@@ -36,9 +36,9 @@ Semantic version control for structured documents: append-only history, stable I
 ### Field notes
 
 <!-- FIELD-NOTES:START -->
+- [Your ad platform counts clicks. Your business needs leads.](https://blog.vernesystems.com/count-leads-not-clicks) &nbsp;<sub>Growth engineering · Nov 2026</sub>
+- [Fix the quote form before you redesign the site.](https://blog.vernesystems.com/fix-quote-form-before-redesign) &nbsp;<sub>Product and brand design · Nov 2026</sub>
 - [What forward-deployed engineering actually means](https://blog.vernesystems.com/what-forward-deployed-engineering-means) &nbsp;<sub>Forward-deployed engineering · Oct 2026</sub>
-- [The forward-deployed engineering handover is the deliverable](https://blog.vernesystems.com/fde-handover-ownership-test) &nbsp;<sub>Forward-deployed engineering · Oct 2026</sub>
-- [Human-in-the-loop approval for AI agents is only as good as its binding](https://blog.vernesystems.com/agent-approval-binding) &nbsp;<sub>Agent governance · Oct 2026</sub>
 <!-- FIELD-NOTES:END -->
 
 ### Stack
