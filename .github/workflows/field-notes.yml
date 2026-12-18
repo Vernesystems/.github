@@ -1,9 +1,7 @@
 name: Refresh field notes
 
 on:
-  schedule:
-    - cron: "17 3 * * *" # daily, 09:17 in Dhaka
-  workflow_dispatch:
+  workflow_dispatch: # manual only (owner decision 2026-12-18)
 
 permissions:
   contents: write
